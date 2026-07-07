@@ -6,6 +6,8 @@ Este projeto implementa um **pipeline ETL completo** em Python utilizando Postgr
 
 O pipeline é **idempotente** e funciona do zero, bastando executar os arquivos em ordem sequencial.
 
+**📥 [DOWNLOAD BASE DE DADOS BRUTA](https://drive.google.com/drive/folders/1PiesrIfxaNEkcct5JFmVngPeKELgursD)**
+
 ---
 
 ## 🏗️ Arquitetura Medallion
